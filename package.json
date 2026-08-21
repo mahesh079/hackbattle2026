@@ -1,0 +1,13 @@
+{
+  "name": "gitlab-node-test",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.18.0",
+    "dotenv": "^16.4.7",
+    "mysql2": "^3.23.4"
+  }
+}
